@@ -1,2 +1,2 @@
-Aquí proporcionamos en enlace al documento IEEE830 que ha sido elaborado de manera colaborativa y se encuentra en nuestro almacenamiento en línea.
+Aquí proporcionamos en enlace al documento IEEE830 que ha sido elaborado de manera colaborativa y se encuentra en nuestro almacenamiento en línea.  
 https://drive.google.com/drive/folders/1lrGrfnf0Nqkfaqdx-K99kFmk6Fk6q0tY
