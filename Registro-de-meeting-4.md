@@ -4,7 +4,9 @@ En esta instancia nos reunimos para votar por la app a desarrollar. En la votaci
 
 # App de Carta para restaurant!!!
 
-Nos dedicamos a elegir un nombre # OrderTablet
+Nos dedicamos a elegir un nombre 
+
+## # OrderTablet
 
 Quedamos en reunirnos con ideas para el desarrollo 
 
