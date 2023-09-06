@@ -9,4 +9,4 @@ Las tres propuestas finalista fueron
 * Gestión de estudiantes
 
 Queda pendiente votación de aplicación final 
-
+![Imagenreunion](https://github.com/IgnacioCarnero/ISPC-KillCode-AplicacionesMoviles/blob/main/imgwiki/Imagenreunion.jpg)
