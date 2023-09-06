@@ -10,3 +10,6 @@ Cierre
 En el cierre de la reunion el compañero Ignacio Carnero completo el formulario requerido por la Institucion con los datos del equipo y se acordo las reuniones que se tendran durante cada uno de los Sprint o de necesitarse para profundizar algun tema.
 Ademas quedo pendiente elegir el proyecto de este año para desarrollar una app movil.
 
+
+
+
