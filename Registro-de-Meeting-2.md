@@ -14,3 +14,4 @@ Durante nuestra reunión del 15 de agosto, los miembros del grupo participamos e
 •	Figuritas álbum
 
 Finalmente, se coordino una próxima Reunión para elegir la idea a desarrollar.
+![Imagen del grupo](https://github.com/IgnacioCarnero/ISPC-KillCode-AplicacionesMoviles/blob/main/imgwiki/grupo.jpg)
