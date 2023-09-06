@@ -1,4 +1,4 @@
-Hoy 06/09/2023 nos reunimos todos para realizar la review del primer Sprint.
+# Reunion 05/09/2023
 
 Después de charlar sobre la clase del dia de la fecha realizamos una valoración de lo acontecido sobre el trabajo de equipo hasta este punto.
 Se destacaron las siguientes cualidades:
