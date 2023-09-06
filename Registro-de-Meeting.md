@@ -11,6 +11,7 @@ En el cierre de la reunion el compañero Ignacio Carnero completo el formulario 
 Ademas quedo pendiente elegir el proyecto de este año para desarrollar una app movil.
 
 ![Imagen del grupo](ISPC-KillCode-AplicacionesMoviles/imgwiki /grupo.jpg)
+[imagen del grupo](ISPC-KillCode-AplicacionesMoviles/imgwiki /grupo.jpg)
 
 
 
