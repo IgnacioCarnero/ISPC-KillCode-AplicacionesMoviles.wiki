@@ -1,6 +1,6 @@
 # SPRINT 1 TESTING 
 
-En esta tarea nos embarcaremos a desarrollar pruebas para nuestro proyecto * OrderTablet * La activida sera realizada a modo de tabla en un documento google docs cuyo en enlace sera adjuntado al final de este esrito. 
+En esta tarea nos embarcaremos a desarrollar pruebas para nuestro proyecto * OrderTablet * La actividad sera realizada a modo de tabla en un documento google docs cuyo enlace sera adjuntado al final de este escrito. 
 
 Actividad
 
