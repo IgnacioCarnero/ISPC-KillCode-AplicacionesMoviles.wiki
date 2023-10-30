@@ -14,8 +14,8 @@ En el siguiente enlace se puede acceder al documento [Sprint 1 TESTING_v2](https
 # Sprint 2
 
 **Actividades:**
-* 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
-* 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
+* 1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto. Enlace al video [Order Tablet - Accesibilidad - Sprint_2](https://drive.google.com/file/d/1W_AVQ_Jk-Ohx7cU7WNdPp6HQ1crJkOKc/view?usp=drive_link)
+* 2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side). Enlace al archivo  [Testing-sprint2-actividad_2.side](https://drive.google.com/file/d/1mSs6bQZ5Vh4QofZ4XIi6JXz8j9Bn0Cwf/view?usp=drive_link)
 
 
 
