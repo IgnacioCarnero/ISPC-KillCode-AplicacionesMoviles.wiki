@@ -13,5 +13,9 @@ En el siguiente enlace se puede acceder al documento [Sprint 1 TESTING_v2](https
 
 # Sprint 2
 
+**Actividades:**
+1 - un video donde muestren de manera rápida (1 minuto) como aplicaron Accesibilidad en su proyecto 
+2 - Automatizar con Selenium IDE el siguiente material publicado Material 3 de estudio obligatorio Eje Temático N° 1 (Archivo .side)
+
 
 
