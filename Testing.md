@@ -19,6 +19,6 @@ En el siguiente enlace se puede acceder al documento [Sprint 1 TESTING_v2](https
 ## Resolución
 * 1 - Enlace al video [Order Tablet - Accesibilidad - Sprint_2](https://drive.google.com/file/d/1W_AVQ_Jk-Ohx7cU7WNdPp6HQ1crJkOKc/view?usp=drive_link).
 * 1 - Enlace a presentación [Order Tablet - Testing_accesibilidad - Sprint 2](https://docs.google.com/presentation/d/1kpBfA0hyViCF-A83olpFofYUizKaNy5d5yVHXL44600/edit?usp=sharing)
-* 2 - Enlace al archivo  [Testing-sprint2-actividad_2.side](https://drive.google.com/file/d/1mSs6bQZ5Vh4QofZ4XIi6JXz8j9Bn0Cwf/view?usp=drive_link) realizado con Selenium IDE 3.17.2 realizado con el navegador Google Chrome.
+* 2 - Enlace al archivo  [Testing-sprint2-actividad_2.side](https://drive.google.com/file/d/1mSs6bQZ5Vh4QofZ4XIi6JXz8j9Bn0Cwf/view?usp=drive_link) realizado con Selenium IDE 3.17.2 con el navegador Google Chrome.
 
 
