@@ -14,5 +14,5 @@ En esta reunión comenzamos por revisar y verificar el archivo AndroidManifest, 
 
 Concluimos la reunión con la finalización exitosa de las tareas de testing y validación de las funcionalidades implementadas.
 
-Nos volveremos a reunir para ultimar detalles
+
 
